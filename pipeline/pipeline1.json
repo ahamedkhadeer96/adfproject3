@@ -59,8 +59,30 @@
 						"type": "DatasetReference"
 					}
 				]
+			},
+			{
+				"name": "Set variable1",
+				"type": "SetVariable",
+				"dependsOn": [],
+				"policy": {
+					"secureOutput": false,
+					"secureInput": false
+				},
+				"userProperties": [],
+				"typeProperties": {
+					"variableName": "testvarible",
+					"value": "test"
+				}
 			}
 		],
+		"variables": {
+			"Testpara": {
+				"type": "String"
+			},
+			"testvarible": {
+				"type": "String"
+			}
+		},
 		"annotations": [],
 		"lastPublishTime": "2026-12-09T03:44:53Z"
 	},
