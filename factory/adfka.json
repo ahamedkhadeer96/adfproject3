@@ -1,0 +1,16 @@
+{
+	"name": "adfka",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "southindia",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "3333e34c-e96c-4d68-a77d-b53471081dbe",
+		"tenantId": "aacf7471-d69c-4e36-bd25-fb8d8d970c3b"
+	}
+}
