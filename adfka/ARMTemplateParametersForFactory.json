@@ -1,0 +1,21 @@
+{
+	"$schema": "https://schema.management.azure.com/schemas/2015-01-01/deploymentParameters.json#",
+	"contentVersion": "1.0.0.0",
+	"parameters": {
+		"factoryName": {
+			"value": "adfka"
+		},
+		"ls_input_accountKey": {
+			"value": ""
+		},
+		"ls_output_accountKey": {
+			"value": ""
+		},
+		"ls_input_properties_typeProperties_url": {
+			"value": "https://storageaccountka.dfs.core.windows.net/"
+		},
+		"ls_output_properties_typeProperties_url": {
+			"value": "https://storageaccountka.dfs.core.windows.net/"
+		}
+	}
+}
